@@ -13,8 +13,7 @@ The project includes:
 ## Files in this repo
 - `custom_cipher.py` — Main Python script (encrypt/decrypt + attack demos)
 - `README.md` — Project instructions (this file)
-- `Report.docx` — Full report (design, algorithms, attacks, analysis) — *add your name & roll number inside*
-- `outputs/run1.png` — Screenshot of the example program run (terminal output)
+- `output/run1.png` — Screenshot of the example program run (terminal output)
 
 ## Requirements
 - Python 3.8 or later
